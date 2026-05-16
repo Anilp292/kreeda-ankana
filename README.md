@@ -127,6 +127,7 @@ export ANDROID_HOME=/home/faris/Android/Sdk
 
 ## Author
 
-Mohammed Faris Sait • USN 1HK22CS076
+Anil P • USN 1JS23IS402
 *VTU Internship — Android App Development using GenAI — Title #6: Kreeda-Ankana*
 # kreeda-ankana
+# Kreeda-Ankana
